@@ -167,6 +167,7 @@ _Sorted alphabetically_
 ### Projects
 
 * [EconForge](https://github.com/EconForge) - Team around Pablo Winant providing packages to solve economic models.
+* [ECB Euro Area Yield Curve MCP](https://github.com/theluckystrike/ecb-euro-area-yield-curve-mcp) - Model Context Protocol server for querying live European Central Bank AAA sovereign yield curves and maturity spreads.
 * [economics-book](https://github.com/philschatz/economics-book) - Economics Textbook (Openstax).
 * [econpizza](https://github.com/gboehl/econpizza) - Toolbox to solve and simulate nonlinear models with heterogeneous agents.
 * [fecon235](https://github.com/rsvp/fecon235) - Computational tools for financial economics, Python code base and tutorials using Jupyter notebooks, includes data retrieval, graphics, and optimization.
