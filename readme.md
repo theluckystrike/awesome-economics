@@ -52,6 +52,7 @@ Datasets
 
 * [FRED2](https://research.stlouisfed.org/fred2/) - 380,000 (macro) time series from 80 sources. Supports plugins for importing data into Excel, Stata, R, and others. Has a mobile app.
 * [World Bank Data](http://data.worldbank.org/) - International macro time series. Has data import plugins.
+* [World Bank Macro Indicators MCP](https://github.com/theluckystrike/world-bank-macro-indicators-mcp) - Open-source zero-key MCP server for querying World Bank macroeconomic and ESG time series across countries ([hosted docs](https://mcpstamp.com/free-servers/world-bank-macro-indicators-mcp/)).
 * [IMF Data](http://www.imf.org/en/Data) - The standard reference for macro data.
 * [Quandl](https://www.quandl.com/) - Aggregate financial and economic data from multiple sources. Some data vendors sell their data via this service. Good integration with statistical software.
 * [MEDevEcon](https://sites.google.com/site/medevecon/devecondata) - Data related to development economics.
